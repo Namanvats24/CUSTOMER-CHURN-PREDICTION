@@ -79,4 +79,4 @@ streamlit run app.py
 
 ---
 
-<div align="center">⭐ If you like this project, give it a
+<p align="center">⭐ If you like this project, give it a star! ⭐</p>
